@@ -80,6 +80,14 @@ Continue from the first unchecked item in the checkpoint list below.
 - Vite reports a non-blocking chunk-size warning because Three.js and icon modules are bundled into one app chunk.
 - Door/window openings are not subtracted; the UI follows the source note that openings are cut after marking on the wall.
 
+## GitHub Pages
+
+- Added `.github/workflows/deploy-pages.yml` to test, build, upload `dist`, and deploy through GitHub Actions Pages.
+- Set Vite `base` to `/raskroyka-doma/` for the repository Pages URL.
+- Local verification after Pages config:
+  - `env CI=true pnpm test -- --run`: passed, 5 tests.
+  - `env CI=true pnpm build`: passed with the same non-blocking chunk-size warning.
+
 ## Known Decisions
 
 - Three.js is mandatory for 3D/WebGL.
